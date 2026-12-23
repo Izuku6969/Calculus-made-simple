@@ -75,6 +75,7 @@ npm run test:e2e     # Playwright end-to-end smoke tests
 ```
 
 ### Build Standalone Windows `.exe`
+Download pre-built Windows installers directly from **[GitHub Releases](https://github.com/Izuku6969/Calculus-made-simple/releases/latest)**, or compile locally:
 ```bash
 npm run icons        # Regenerate PNG & Windows .ico icons
 npm run build:desktop
