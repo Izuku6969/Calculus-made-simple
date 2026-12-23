@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "paths": {
+      "@calculus-studio/math-engine": ["../../packages/math-engine/src/index.ts"],
+      "@calculus-studio/curriculum": ["../../packages/curriculum/src/index.ts"],
+      "@calculus-studio/visualizers-2d": ["../../packages/visualizers-2d/src/index.ts"],
+      "@calculus-studio/visualizers-3d": ["../../packages/visualizers-3d/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

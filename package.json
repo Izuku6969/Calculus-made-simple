@@ -1,0 +1,35 @@
+{
+  "name": "calculus-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open-source interactive visual Calculus learning studio desktop app powered by Tauri, React, Canvas, and Three.js",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@calculus-studio/web",
+    "build": "npm run build --workspace=@calculus-studio/web",
+    "build:desktop": "npm run build && npm run tauri:build --workspace=@calculus-studio/desktop",
+    "typecheck": "tsc -p packages/math-engine/tsconfig.json --noEmit && tsc -p packages/curriculum/tsconfig.json --noEmit && tsc -p packages/visualizers-2d/tsconfig.json --noEmit && tsc -p packages/visualizers-3d/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npm run test:e2e --workspace=@calculus-studio/web",
+    "icons": "node scripts/generate-icons.mjs",
+    "lint": "npm run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/three": "0.170.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "overrides": {
+    "@types/three": "0.170.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
