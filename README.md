@@ -4,6 +4,18 @@
 
 Every equation drives a live, real-time 2D or 3D visual simulation. Drag parameters, scrub time, roll hikers down gradients, and sculpt solids of revolution—paired with plain-English **Kid Mode** intuition and formal **Exam Mode** rigor.
 
+## Download
+
+Get the standalone offline Windows desktop app (no Node.js or Rust needed):
+
+| Download | Description |
+|----------|-------------|
+| **[Calculus-Studio-v1.0.0-Windows.zip](https://github.com/Izuku6969/Calculus-made-simple/raw/main/downloads/Calculus-Studio-v1.0.0-Windows.zip)** | Complete Windows bundle (NSIS setup `.exe`, `.msi`, portable `.exe`, README & LICENSE) — also stored in [`downloads/`](./downloads/) |
+| **[Calculus Studio_1.0.0_x64-setup.exe](https://github.com/Izuku6969/Calculus-made-simple/releases/download/v1.0.0/Calculus.Studio_1.0.0_x64-setup.exe)** | Direct Windows installer (adds desktop shortcut & logo) |
+| **[All Release Assets (v1.0.0)](https://github.com/Izuku6969/Calculus-made-simple/releases/tag/v1.0.0)** | Portable `.exe`, `.msi` installer, and release notes |
+
+> **Windows SmartScreen:** Because this open-source build is unsigned, click **More info → Run anyway** if Windows prompts on first launch.
+
 ## Architecture
 
 ```mermaid
